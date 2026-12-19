@@ -1,387 +1,142 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dlex — Professional yuridik xizmatlar va biznes himoyasi</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23c28e2b'><path d='M12 2a1 1 0 011 1v1.07A7.002 7.002 0 0119 11h1a1 1 0 110 2h-1a7.002 7.002 0 01-6 6.93V21h3a1 1 0 110 2H8a1 1 0 110-2h3v-1.07A7.002 7.002 0 015 13H4a1 1 0 110-2h1a7.002 7.002 0 016-6.93V3a1 1 0 011-1zm-5 9a5 5 0 0010 0H7z'/></svg>">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Haqiqat yuridik byurosi (Toxa) — Tadbirkorlar uchun shartnoma, soliq va sud ishlari</title>
+<meta name="description" content="Shartnoma imzolashdan oldin, tekshiruv kelganda yoki sherigingiz bilan kelisholmay qolganda — advokat ishingizni oʻqib chiqadi va nima qilish kerakligini ochiq aytadi.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--main:#1e3a5f;--dark:#0a1626;--accent:#a16207;--soft:#f1f4f8;--font:'Inter'}</style>
 </head>
 <body>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span><span>Haqiqat yuridik byurosi <small>(Toxa)</small></span></a>
+    <nav class="nav" id="nav" aria-label="Asosiy menyu">
+      <a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#tartib">Qanday ishlaymiz</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a>
+    </nav>
+    <a class="btn small" href="#aloqa">Yozilish</a>
+    <button class="burger" id="burger" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  </div>
+</header>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="container nav-container">
-      <a href="#hero" class="logo">
-        <span class="logo-symbol"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span>
-        <span class="logo-name">DLEX<span>.</span></span>
-      </a>
-
-      <input type="checkbox" id="menu-toggle" class="menu-toggle">
-      <label for="menu-toggle" class="burger-btn" aria-label="Menyuni ochish">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
-
-      <nav class="nav-menu">
-        <a href="#kompaniya" class="nav-link">Kompaniya haqida</a>
-        <a href="#amaliyot" class="nav-link">Amaliyot sohalari</a>
-        <a href="#afzalliklar" class="nav-link">Afzalliklar</a>
-        <a href="#advokatlar" class="nav-link">Advokatlar</a>
-        <a href="#fikrlar" class="nav-link">Mijozlar fikri</a>
-        <a href="#maslahat" class="btn btn-gold nav-btn">Konsultatsiya</a>
-      </nav>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="tag">Tadbirkorlar uchun shartnoma, soliq va sud ishlari</p>
+      <h1>Biznesingizni qogʻozdagi xatolardan himoya qilamiz</h1>
+      <p class="lead">Shartnoma imzolashdan oldin, tekshiruv kelganda yoki sherigingiz bilan kelisholmay qolganda — advokat ishingizni oʻqib chiqadi va nima qilish kerakligini ochiq aytadi.</p>
+      <div class="actions"><a class="btn" href="#aloqa">Yozilish</a><a class="btn ghost" href="#xizmatlar">Narxlarni koʻrish</a></div>
+      <ul class="facts"><li><i class="fa-solid fa-clock" aria-hidden="true"></i>Birinchi maslahat 30 daqiqa bepul</li><li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Advokatlik sirlari saqlanadi</li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Narx shartnomada qayd etiladi</li></ul>
     </div>
-  </header>
+    <figure class="hero-photo"><img src="img/c01.jpg" alt="Haqiqat yuridik byurosi" width="960" height="640"></figure>
+  </div>
+</section>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="legal-badge">Oliy toifali huquqiy yordam</div>
-        <h1 class="hero-title">Biznesingiz va manfaatlaringizning ishonchli huquqiy qalqoni</h1>
-        <p class="hero-desc">
-          Dlex — murakkab korporativ nizolar, shartnomaviy huquq va sudda himoya qilish boʻyicha 10 yildan ortiq tajribaga ega yetakchi yuridik amaliyot firmasi.
-        </p>
-        <div class="hero-actions">
-          <a href="#maslahat" class="btn btn-gold btn-lg">Dastlabki tahlilga yozilish</a>
-          <a href="#amaliyot" class="btn btn-outline-light btn-lg">Xizmatlar bilan tanishish</a>
-        </div>
-        <div class="hero-counters">
-          <div class="counter-box">
-            <span class="c-num">98%</span>
-            <span class="c-lbl">Yutilgan sud ishlari</span>
-          </div>
-          <div class="counter-box">
-            <span class="c-num">450+</span>
-            <span class="c-lbl">Doimiy korporativ mijozlar</span>
-          </div>
-          <div class="counter-box">
-            <span class="c-num">10+</span>
-            <span class="c-lbl">Yillik muvaffaqiyatli tajriba</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="guarantee-card">
-          <div class="gc-badge">Ekspert xulosasi</div>
-          <h3>Huquqiy xatarlarni 100% oldindan aniqlaymiz</h3>
-          <p>Kompaniyangiz shartnomalari, soliq majburiyatlari va hamkorlik kelishuvlarini toʻliq huquqiy auditdan oʻtkazamiz.</p>
-          <div class="gc-points">
-            <div class="gcp-item">
-              <span class="check-icon">✓</span>
-              <span>Shartnomalar auditini oʻtkazish</span>
-            </div>
-            <div class="gcp-item">
-              <span class="check-icon">✓</span>
-              <span>Sudda vakillik va himoya</span>
-            </div>
-            <div class="gcp-item">
-              <span class="check-icon">✓</span>
-              <span>Intellektual mulkni roʻyxatdan oʻtkazish</span>
-            </div>
-          </div>
-          <a href="#maslahat" class="btn btn-gold btn-block">Mutaxassis bilan bogʻlanish</a>
-        </div>
-      </div>
+<section class="sec" id="xizmatlar">
+  <div class="wrap">
+    <div class="head"><h2>Xizmatlar va narxlar</h2><p>Narxlar 2026-yil uchun. Aniq summa buyurtma paytida kelishiladi.</p></div>
+    <div class="tabs" role="tablist"><button type="button" role="tab" data-g="" aria-selected="true">Hammasi</button><button type="button" role="tab" data-g="Doimiy xizmat" aria-selected="false">Doimiy xizmat</button><button type="button" role="tab" data-g="Bir martalik ishlar" aria-selected="false">Bir martalik ishlar</button><button type="button" role="tab" data-g="Sud" aria-selected="false">Sud</button></div>
+    <div class="items" id="items">
+      <article class="item" data-g="Doimiy xizmat">
+        <div><h3>Yuridik abonement</h3><p>Oyiga 10 soatgacha maslahat, shartnomalarni tekshirish</p></div>
+        <div class="price"><b>3 500 000 soʻm</b><span>/ oy</span><button type="button" class="pick" data-id="x0">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Doimiy xizmat">
+        <div><h3>Kadrlar hujjatlari</h3><p>Mehnat shartnomalari, buyruqlar, ichki tartib</p></div>
+        <div class="price"><b>1 800 000 soʻm</b><span>/ oy</span><button type="button" class="pick" data-id="x1">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Bir martalik ishlar">
+        <div><h3>Shartnoma tuzish</h3><p>Yetkazib berish, ijara, xizmat koʻrsatish</p></div>
+        <div class="price"><b>900 000 soʻm</b><span>/ shartnoma</span><button type="button" class="pick" data-id="x2">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Bir martalik ishlar">
+        <div><h3>Firma ochish yoki yopish</h3><p>MChJ, ustav, roʻyxatdan oʻtkazish</p></div>
+        <div class="price"><b>1 500 000 soʻm</b><span>/ xizmat</span><button type="button" class="pick" data-id="x3">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Bir martalik ishlar">
+        <div><h3>Soliq tekshiruviga tayyorlash</h3><p>Hujjatlarni koʻrib chiqish, tushuntirish xati</p></div>
+        <div class="price"><b>2 500 000 soʻm</b><span>/ tekshiruv</span><button type="button" class="pick" data-id="x4">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Sud">
+        <div><h3>Iqtisodiy sudda vakillik</h3><p>Daʼvo arizasi, majlislar, birinchi instansiya</p></div>
+        <div class="price"><b>6 000 000 soʻm</b><span>/ ish</span><button type="button" class="pick" data-id="x5">Tanlash</button></div>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- KOMPANIYA HAQIDA -->
-  <section class="section bg-light" id="kompaniya">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Dlex haqida</span>
-        <h2 class="section-title">Qonun ustuvorligi va qatʼiy tamoyillar</h2>
-        <p class="section-desc">Biz har bir mijozning huquqiy xavfsizligini taʼminlashga masʼuliyat bilan yondashamiz.</p>
-      </div>
-
-      <div class="about-grid">
-        <div class="ab-item">
-          <div class="ab-icon"><i class="fa-solid fa-landmark" aria-hidden="true"></i></div>
-          <h3>Kuchli sud amaliyoti</h3>
-          <p>Iqtisodiy, fuqarolik va maʼmuriy sudlarda kompaniyalarni barcha instansiyalarda himoya qilamiz.</p>
-        </div>
-        <div class="ab-item">
-          <div class="ab-icon"><i class="fa-solid fa-scroll" aria-hidden="true"></i></div>
-          <h3>Shaffof va aniq shartnomalar</h3>
-          <p>Har bir band biznesingiz foydasiga ishlashini taʼminlab, moliyaviy yoʻqotishlarning oldini olamiz.</p>
-        </div>
-        <div class="ab-item">
-          <div class="ab-icon"><i class="fa-solid fa-lock" aria-hidden="true"></i></div>
-          <h3>Advokatlik siri kafolati</h3>
-          <p>Mijoz bilan almashilgan barcha maʼlumotlar qonun himoyasida va qatʼiy maxfiylik ostida saqlanadi.</p>
-        </div>
-      </div>
+<section class="sec soft" id="biz-haqimizda">
+  <div class="wrap about">
+    <figure><img src="img/c04.jpg" alt="Haqiqat yuridik byurosi" loading="lazy" width="960" height="640"></figure>
+    <div>
+      <h2>Kichik byuro — har bir ish advokatning oʻz qoʻlida</h2>
+      <p>Byuroda uch nafar advokat va ikki nafar yurist ishlaydi. Ishingizni boshidan oxirigacha bitta advokat olib boradi va har bir bosqichdan keyin sizga qisqa hisobot yozadi. Yutish ehtimoli past boʻlsa, buni ham birinchi uchrashuvda aytamiz.</p>
+      <ul class="ticks"><li><i class="fa-solid fa-check" aria-hidden="true"></i>Hujjatlarni Telegram orqali yuborsa boʻladi</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Viloyat sudlarida ham qatnashamiz</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Toʻlov bosqichma-bosqich</li></ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- AMALIYOT SOHALARI -->
-  <section class="section" id="amaliyot">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Xizmatlarimiz</span>
-        <h2 class="section-title">Huquqiy amaliyotning asosiy yoʻnalishlari</h2>
-        <p class="section-desc">Biznes va jismoniy shaxslar uchun professional yechimlar.</p>
-      </div>
+<section class="sec" id="tartib">
+  <div class="wrap">
+    <div class="head"><h2>Qanday ishlaymiz</h2></div>
+    <ol class="steps"><li><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i><h3>Murojaat</h3><p>Muammoni qisqa yozing</p></li><li><i class="fa-solid fa-comments" aria-hidden="true"></i><h3>Bepul maslahat</h3><p>30 daqiqa, ofisda yoki onlayn</p></li><li><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><h3>Shartnoma</h3><p>Narx va ish hajmi</p></li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><h3>Ish yuritish</h3><p>Har bosqichdan keyin hisobot</p></li></ol>
+  </div>
+</section>
 
-      <div class="practices-grid">
-        <div class="practice-card">
-          <div class="p-num">01</div>
-          <h3>Korporativ huquq va M&A</h3>
-          <p>Kompaniyalarni taʼsis etish, qayta tashkil qilish, aksiyadorlar kelishuvi va korporativ boshqaruv tizimini yaratish.</p>
-        </div>
+<section class="sec soft" id="savollar">
+  <div class="wrap narrow">
+    <div class="head"><h2>Koʻp beriladigan savollar</h2></div>
+    <details open><summary>Bepul maslahatda nima qilinadi?</summary><p>Hujjatlaringizni koʻrib, qanday yoʻllar borligini tushuntiramiz. Hujjat tayyorlash alohida toʻlanadi.</p></details>
+    <details><summary>Jismoniy shaxslar bilan ishlaysizlarmi?</summary><p>Asosan tadbirkorlar bilan, lekin mulk va meros masalalarida fuqarolarni ham qabul qilamiz.</p></details>
+    <details><summary>Onlayn ishlash mumkinmi?</summary><p>Ha, uchrashuvlar Zoom yoki Telegram orqali, hujjatlar elektron imzo bilan.</p></details>
+  </div>
+</section>
 
-        <div class="practice-card">
-          <div class="p-num">02</div>
-          <h3>Sud va arbitraj nizolari</h3>
-          <p>Iqtisodiy nizolar, qarz undirish, yetkazib berish boʻyicha daʼvolar va xalqaro arbitrajda vakillik.</p>
-        </div>
-
-        <div class="practice-card">
-          <div class="p-num">03</div>
-          <h3>Soliq auditi va nizolar</h3>
-          <p>Soliq tekshiruvlarida tadbirkor manfaatlarini himoya qilish, ortiqcha hisoblangan toʻlovlarni bekor qilish.</p>
-        </div>
-
-        <div class="practice-card">
-          <div class="p-num">04</div>
-          <h3>Shartnomalar ekspertizasi</h3>
-          <p>Har qanday turdagi oldi-sotdi, xizmat koʻrsatish va xalqaro eksport-import kontraktlarini ishlab chiqish.</p>
-        </div>
-
-        <div class="practice-card">
-          <div class="p-num">05</div>
-          <h3>Intellektual mulk va brend</h3>
-          <p>Savdo belgilari (tovar belgisi), patentlar, mualliflik huquqlarini roʻyxatdan oʻtkazish va noqonuniy nusxalardan himoya.</p>
-        </div>
-
-        <div class="practice-card">
-          <div class="p-num">06</div>
-          <h3>Koʻchmas mulk va qurilish</h3>
-          <p>Yer ajratish, qurilish ruxsatnomalari, ijara shartnomalari va koʻchmas mulk oldi-sotdi bitimlarini toʻliq kuzatish.</p>
-        </div>
-      </div>
+<section class="sec dark" id="aloqa">
+  <div class="wrap contact">
+    <div>
+      <h2>Bepul maslahatga yozilish</h2>
+      <p>Formani toʻldiring, ish vaqtida 15 daqiqa ichida qoʻngʻiroq qilamiz.</p>
+      <ul class="info">
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+998712441870">+998 71 244 18 70</a></li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Toshkent, Mirobod tumani, Afrosiyob koʻchasi, 12-uy, 3-qavat<small>Moʻljal: «Oybek» metrosi, Afrosiyob mehmonxonasi yonida</small></span></li>
+        <li><i class="fa-solid fa-clock" aria-hidden="true"></i>Dush – Juma 9:00 – 18:00</li>
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i>advokat@haqiqat-namuna.uz</li>
+        <li><i class="fa-brands fa-telegram" aria-hidden="true"></i>Telegram: @haqiqat_yurist</li>
+      </ul>
     </div>
-  </section>
+    <form class="form" id="form" novalidate>
+      <label>Ismingiz<input id="f-name" name="name" autocomplete="name" placeholder="Masalan: Dilnoza" required></label>
+      <label>Telefon raqamingiz<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67" required></label>
+      <label>Xizmat<select id="f-item" name="item"><option value="x0">Yuridik abonement — 3 500 000 soʻm</option><option value="x1">Kadrlar hujjatlari — 1 800 000 soʻm</option><option value="x2">Shartnoma tuzish — 900 000 soʻm</option><option value="x3">Firma ochish yoki yopish — 1 500 000 soʻm</option><option value="x4">Soliq tekshiruviga tayyorlash — 2 500 000 soʻm</option><option value="x5">Iqtisodiy sudda vakillik — 6 000 000 soʻm</option></select></label>
+      <div class="row2">
 
-  <!-- AFZALLIKLAR -->
-  <section class="section bg-light" id="afzalliklar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Nega Dlex?</span>
-        <h2 class="section-title">Natijaga qaratilgan strategik yondashuv</h2>
-        <p class="section-desc">Biz shunchaki maslahat bermaymiz — muammoni oxirigacha hal qilamiz.</p>
+        <label>Qulay sana<input id="f-date" name="date" type="date"></label>
       </div>
+      <label>Izoh<textarea id="f-note" name="note" rows="3" placeholder="Qoʻshimcha istaklaringiz"></textarea></label>
+      <p class="sum" id="sum" aria-live="polite"></p>
+      <button class="btn wide" type="submit">Yozilish</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
 
-      <div class="benefits-grid">
-        <div class="benefit-box">
-          <div class="b-icon"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></div>
-          <h3>Individual strategiya</h3>
-          <p>Har bir ish uchun oʻziga xos tahlil oʻtkaziladi va gʻalaba qozonish ehtimoli eng yuqori boʻlgan yoʻl tanlanadi.</p>
-        </div>
-
-        <div class="benefit-box">
-          <div class="b-icon"><i class="fa-solid fa-chart-column" aria-hidden="true"></i></div>
-          <h3>Halol va shaffof baholash</h3>
-          <p>Agar ishning istiqboli past boʻlsa, mijozga bu haqda ochiq aytamiz va bekorga pul sarflanishining oldini olamiz.</p>
-        </div>
-
-        <div class="benefit-box">
-          <div class="b-icon"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></div>
-          <h3>Doimiy aloqa va hisobot</h3>
-          <p>Har bir bosqich va sud majlisi natijalari boʻyicha mijozga yozma hisobotlar va tushuntirishlar taqdim etiladi.</p>
-        </div>
-
-        <div class="benefit-box">
-          <div class="b-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
-          <h3>Fiksatsiyalangan gonorar</h3>
-          <p>Xizmat narxlari shartnomada aniq koʻrsatiladi, yashirin xarajatlar va asossiz toʻlovlar talab qilinmaydi.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ADVOKATLAR -->
-  <section class="section" id="advokatlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Jamoamiz</span>
-        <h2 class="section-title">Kompaniyaning yetakchi yuristlari va hamkorlari</h2>
-        <p class="section-desc">Katta amaliyotga va muvaffaqiyatli keyslarga ega professional mutaxassislar.</p>
-      </div>
-
-      <div class="lawyers-grid">
-        <div class="lawyer-card">
-          <div class="lawyer-img-placeholder">
-            <span class="l-avatar">FS</span>
-          </div>
-          <div class="lawyer-info">
-            <span class="l-pos">Bosh boshqaruvchi hamkor</span>
-            <h3>Farrux Saidov</h3>
-            <p>15 yillik amaliyot. Korporativ huquq, yirik bitimlar va xalqaro tijorat arbitraji boʻyicha ekspert.</p>
-          </div>
-        </div>
-
-        <div class="lawyer-card">
-          <div class="lawyer-img-placeholder">
-            <span class="l-avatar">KY</span>
-          </div>
-          <div class="lawyer-info">
-            <span class="l-pos">Katta maslahatchi</span>
-            <h3>Kamola Yoqubova</h3>
-            <p>11 yillik amaliyot. Soliq huquqi, intellektual mulk va korxonalarni tekshiruvlardan himoya qilish boʻyicha maslahatchi.</p>
-          </div>
-        </div>
-
-        <div class="lawyer-card">
-          <div class="lawyer-img-placeholder">
-            <span class="l-avatar">RI</span>
-          </div>
-          <div class="lawyer-info">
-            <span class="l-pos">Sud amaliyoti rahbari</span>
-            <h3>Rustam Ibrohimov</h3>
-            <p>13 yillik amaliyot. Oliy sud va iqtisodiy sudlarda 300 dan ortiq muvaffaqiyatli himoya tajribasiga ega advokat.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FIKRLAR -->
-  <section class="section bg-light" id="fikrlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Tavsiyalar</span>
-        <h2 class="section-title">Mijozlarimizning biz haqimizdagi fikrlari</h2>
-        <p class="section-desc">Biznes rahbarlari va tadbirkorlarning ishonchli hamkorligi.</p>
-      </div>
-
-      <div class="testimonials-grid">
-        <div class="test-item">
-          <p class="t-text">"Katta investitsiya loyihamizda shartnomalarni tekshirishni Dlex jamoasiga topshirgan edik. Ular bir nechta jiddiy xatarlarni aniqlab, 200 000 dollar yoʻqotilishidan saqlab qolishdi."</p>
-          <div class="t-user">
-            <strong>Mansurbek Norboyev</strong>
-            <span>"Universal Invest" bosh direktori</span>
-          </div>
-        </div>
-
-        <div class="test-item">
-          <p class="t-text">"Soliq idoralari bilan boʻlgan nohaq daʼvo boʻyicha Rustam Ibrohimov sud orqali barcha jarimalarni toʻliq bekor qilib berdi. Haqiqiy professionallar!"</p>
-          <div class="t-user">
-            <strong>Gulchehra Karimova</strong>
-            <span>"Apex Logistika" taʼsischisi</span>
-          </div>
-        </div>
-
-        <div class="test-item">
-          <p class="t-text">"Korxonamizni 3 yildan buyon Dlex abonentlik asosida toʻliq huquqiy qoʻllab-quvvatlaydi. Har doim aniq, tezkor va puxta javob olamiz."</p>
-          <div class="t-user">
-            <strong>Alisher Zokirov</strong>
-            <span>"Zokir Tekstil" korxonasi rahbari</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BOGʻLANISH / MASLAHAT -->
-  <section class="section" id="maslahat">
-    <div class="container">
-      <div class="consult-box">
-        <div class="consult-info">
-          <span class="sub-title text-gold">Maxfiy va ishonchli</span>
-          <h2 class="consult-title">Huquqiy masalani tahlil qilish uchun ariza qoldiring</h2>
-          <p class="consult-desc">
-            Vaziyatingizni qisqacha bayon eting. Advokatlarimiz 1 soat ichida ishni koʻrib chiqib, siz bilan bogʻlanadi.
-          </p>
-          <div class="consult-details">
-            <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Toshkent sh., Mirobod tumani, Afrosiyob koʻchasi, 4A, "Grand Plaza" biznes markazi</p>
-            <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +998 71 200 33 55</p>
-            <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> legal@dlex-namuna.uz</p>
-          </div>
-        </div>
-
-        <div class="consult-form-box">
-          <form class="consult-form" action="#maslahat" method="get">
-            <div class="form-group">
-              <label for="l-name">Ism va familiyangiz</label>
-              <input type="text" id="l-name" placeholder="Masalan: Nodirbek Rustamov" required>
-            </div>
-            <div class="form-group">
-              <label for="l-phone">Telefon raqamingiz</label>
-              <input type="tel" id="l-phone" placeholder="+998 90 123 45 67" required>
-            </div>
-            <div class="form-group">
-              <label for="l-type">Huquqiy masala sohasi</label>
-              <select id="l-type">
-                <option value="corp">Korporativ huquq / Biznes</option>
-                <option value="court">Sudda himoya / Qarz undirish</option>
-                <option value="tax">Soliq masalalari</option>
-                <option value="contract">Shartnomalar ekspertizasi</option>
-                <option value="ip">Brend va intellektual mulk</option>
-                <option value="other">Boshqa yuridik masala</option>
-              </select>
-            </div>
-            <button type="submit" class="btn btn-gold btn-block btn-lg">Arizani joʻnatish</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="logo">
-            <span class="logo-symbol"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span>
-            <span class="logo-name text-white">DLEX<span>.</span></span>
-          </div>
-          <p class="brand-desc">
-            Biznes va fuqarolar uchun yuqori darajadagi yuridik xizmatlar va sud himoyasi.
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Amaliyot</h4>
-          <ul>
-            <li><a href="#amaliyot">Korporativ huquq</a></li>
-            <li><a href="#amaliyot">Sud va arbitraj</a></li>
-            <li><a href="#amaliyot">Soliq masalalari</a></li>
-            <li><a href="#amaliyot">Shartnomalar auditi</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Kompaniya</h4>
-          <ul>
-            <li><a href="#kompaniya">Kompaniya haqida</a></li>
-            <li><a href="#advokatlar">Advokatlarimiz</a></li>
-            <li><a href="#afzalliklar">Nega Dlex?</a></li>
-            <li><a href="#fikrlar">Mijozlar fikri</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Manzil</h4>
-          <p>Toshkent sh., Mirobod t., Afrosiyob koʻchasi, 4A</p>
-          <p>+998 71 200 33 55</p>
-          <p>Du — Ju: 09:00 — 19:00</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Dlex Yuridik Kompaniyasi. Barcha huquqlar himoyalangan.</p>
-        <p class="demo-notice">Bu namunaviy dizayn</p>
-      </div>
-    </div>
-  </footer>
-
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span><span>Haqiqat yuridik byurosi <small>(Toxa)</small></span></a><p>Tadbirkorlar uchun shartnoma, soliq va sud ishlari.</p></div>
+    <div><h3>Boʻlimlar</h3><a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a></div>
+    <div><h3>Aloqa</h3><span>+998 71 244 18 70</span><span>Dush – Juma 9:00 – 18:00</span></div>
+  </div>
+  <div class="wrap fine">
+    <p>UI namunasi: kompaniya, manzil, telefon va narxlar namuna uchun yozilgan.</p>
+    <p>Suratlar: <a href="https://commons.wikimedia.org/wiki/File:Paperblanks%C2%AE_books_(shelf).jpg">User:Mattes</a>, Public domain; <a href="https://commons.wikimedia.org/wiki/File:Canadian_law_books_on_shelf_(31089552820).jpg">David Whelan</a>, CC0 — Wikimedia Commons.</p>
+  </div>
+</footer>
+<script>window.ITEMS=[{"id":"x0","name":"Yuridik abonement","price":3500000},{"id":"x1","name":"Kadrlar hujjatlari","price":1800000},{"id":"x2","name":"Shartnoma tuzish","price":900000},{"id":"x3","name":"Firma ochish yoki yopish","price":1500000},{"id":"x4","name":"Soliq tekshiruviga tayyorlash","price":2500000},{"id":"x5","name":"Iqtisodiy sudda vakillik","price":6000000}];</script>
+<script src="app.js"></script>
 </body>
 </html>
-
